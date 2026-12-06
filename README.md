@@ -19,9 +19,10 @@ An Arduino-based system using a PIR motion sensor and an LDR to control lighting
 ### Temperature-Controlled Cooling System — in progress
 An Arduino project exploring temperature sensing and automatic fan control. So far, I have tested the DS18B20 temperature sensor and SSD1306 OLED display separately. The fan-control stage is still in development.
 
-## Other work
+[View the project documentation](https://github.com/Fola-bit/Fola-bit/tree/main/temperature-controlled-cooling-system)
 
-- **Python To-do List:** a small command-line project using lists, loops, functions and conditionals.
+### Python To-do List
+A small command-line project using lists, loops, functions and conditionals.
 
 [View the project](https://github.com/Fola-bit/To-do-list-python)
 
